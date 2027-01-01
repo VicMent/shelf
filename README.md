@@ -38,7 +38,7 @@ dotnet run --project src
 dotnet run --project tests
 ```
 
-The tests move real folders in a temporary directory and push to a local git server. They cover interrupted moves, files that change while copying, read-only and hidden files, long paths, worktrees and Git LFS. They also run on every push.
+The tests move real folders in a temporary directory and push to a local git server. They cover interrupted moves, files that change while copying, read-only and hidden files, long paths, worktrees and Git LFS. They also run on every push, except the two that need WizTree.
 
 ## Layout
 
